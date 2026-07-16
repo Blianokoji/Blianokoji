@@ -98,7 +98,3 @@ I am a passionate software developer from India. I love building high-performanc
     <img src="https://github-profile-trophy.vercel.app/?username=blianokoji&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true&column=7" alt="Blessen's Trophies" />
   </a>
 </p>
-
-<div align="center">
-  <i>Let's build something amazing together! 🚀</i>
-</div>
