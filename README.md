@@ -1,22 +1,104 @@
-<h1 align="center">Hi 👋, I'm Blessen Eby</h1>
-<h3 align="center">A passionate developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=blianokoji&label=Profile%20views&color=0e75b6&style=flat" alt="blianokoji" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=blianokoji" alt="blianokoji" /></a> </p>
-
-- 🌱 I’m currently learning **Go, Web3**
-
-- 📫 How to reach me **blessenprojects@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/blessen-eby-7875b6259" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https:blessen-eby-7875b6259" height="30" width="40" /></a>
+<!-- Banner Section -->
+<p align="center">
+  <img src="banner.jpg" alt="Blessen Eby Banner" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<!-- Title & Typing Animation -->
+<h1 align="center">Hi there! I'm Blessen Eby 👋</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Systems+Learner;Web3+Explorer;Building+High-Performance+Apps" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=blianokoji&show_icons=true&locale=en&layout=compact" alt="blianokoji" /></p>
+<!-- Social Links & Badges -->
+<p align="center">
+  <a href="https://linkedin.com/in/blessen-eby-7875b6259" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=0b0f19" alt="LinkedIn" />
+  </a>
+  <a href="mailto:blessenprojects@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=0b0f19" alt="Email" />
+  </a>
+  <a href="https://github.com/blianokoji">
+    <img src="https://komarev.com/ghpvc/?username=blianokoji&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
+  </a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=blianokoji&show_icons=true&locale=en" alt="blianokoji" /></p>
+---
+
+### 👨‍💻 About Me
+
+I am a passionate software developer from India. I love building high-performance web applications, designing elegant user interfaces, and solving complex architectural challenges. Currently, I am diving deep into backend development, systems programming, and the world of Web3.
+
+- ⚙️ **Currently learning**: Go, Web3
+- 🚀 **Active in**: Full-Stack Projects, Distributed Architectures
+- 💬 **Ask me about**: TypeScript, React, Python, Go
+- 📫 **How to reach me**: [blessenprojects@gmail.com](mailto:blessenprojects@gmail.com)
+- 🤝 **Let's connect**: Whether you want to discuss technology, a new project, or just say hi, feel free to reach out!
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <b>🌐 Frontend Development</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" />
+  </a>
+</p>
+
+<p align="center">
+  <b>⚙️ Backend & Systems</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,py,c,cpp,go" />
+  </a>
+</p>
+
+<p align="center">
+  <b>💾 Databases & Infrastructure</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,gcp,docker,nginx" />
+  </a>
+</p>
+
+<p align="center">
+  <b>🔧 Tools & Utilities</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,figma,photoshop,postman,linux,bash,vscode" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <a href="https://github.com/blianokoji">
+    <img src="https://github-readme-stats.vercel.app/api?username=blianokoji&show_icons=true&bg_color=0b0f19&title_color=a78bfa&text_color=94a3b8&icon_color=22d3ee&hide_border=true&include_all_commits=true" alt="Blessen's GitHub Stats" height="195" />
+  </a>
+  <a href="https://github.com/blianokoji">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=blianokoji&background=0b0f19&fire=22d3ee&ring=a78bfa&ring_highlight=22d3ee&text=94a3b8&stroke=1e293b&hide_border=true" alt="Blessen's Streak Stats" height="195" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://github.com/blianokoji">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=blianokoji&show_icons=true&bg_color=0b0f19&title_color=a78bfa&text_color=94a3b8&icon_color=22d3ee&hide_border=true&layout=compact&langs_count=8" alt="Blessen's Top Languages" />
+  </a>
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=blianokoji&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true&column=7" alt="Blessen's Trophies" />
+  </a>
+</p>
+
+<div align="center">
+  <i>Let's build something amazing together! 🚀</i>
+</div>
